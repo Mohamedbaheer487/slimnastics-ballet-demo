@@ -1,0 +1,11 @@
+/* Slimnastics - ballet-slipper pink, studio grey, one ink black */
+:root{--scheme:light;--bg:#fdf3f3;--bg2:#f9e3e5;--card:#fff;--line:rgba(70,30,40,.1);--line2:rgba(70,30,40,.24);--tx:#2a1b20;--tx2:#5a434a;--mut:#8a6f77;--acc:#c2486a;--acc2:#c2486a;--accTx:#fff;--btn:#c2486a;--in:#fff;--glow:rgba(238,150,170,.25);--disp:'Italiana',serif;--dispAr:'Tajawal',sans-serif;--dispW:400;--r:28px;--rb:999px;--bqShade:rgba(40,14,24,.42)}
+html[lang=ar]{--dispW:300}html[lang=ar] em{font-weight:500}html[lang=en] h1,html[lang=en] h2{letter-spacing:-.03em;line-height:.98}html[lang=en] .hero h1{font-size:clamp(52px,7.4vw,124px)}html[lang=en] .head h2{font-size:clamp(38px,5vw,76px)}
+.marquee{background:transparent}.mq div{font-family:var(--disp);font-size:24px;text-transform:none;letter-spacing:0;color:var(--acc)}html[lang=ar] .mq div{font-family:var(--dispAr);font-size:19px}
+.foot{background:#f4cdd4}.foot .call{color:#8c2445}
+.sb-a{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;margin-bottom:26px}.sb-a b{font:400 clamp(110px,15vw,210px)/.8 'Italiana',serif;color:var(--acc);min-width:1.15em;text-align:center}
+.sb-a input{direction:ltr;-webkit-appearance:none;appearance:none;height:44px;background:none;border:0;padding:0}.sb-a input::-webkit-slider-runnable-track{height:2px;background:#e3a5b3}.sb-a input::-moz-range-track{height:2px;background:#e3a5b3}
+.sb-a input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-16px;border-radius:50%;background:var(--acc);border:7px solid #fff;box-shadow:0 6px 20px rgba(194,72,106,.4)}.sb-a input::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--acc);border:7px solid #fff}
+.sb-v{min-height:620px;height:100%}.sb-v video{position:absolute;inset:0}.sb-v:after{content:"";position:absolute;inset:60% 0 0;background:linear-gradient(0deg,rgba(40,14,24,.75),transparent)}
+.sb-l{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;font-size:16px}.sb-l li{border-inline-start:2px solid var(--acc);padding-inline-start:12px}
+@media (max-width:600px){html[lang=en] .hero h1{font-size:56px!important}.sb-a{gap:16px}.sb-v{min-height:0;aspect-ratio:4/5}}
